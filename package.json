@@ -1,0 +1,22 @@
+{
+  "name": "learn-mongodb",
+  "version": "1.0.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "learn-mongodb"
+  },
+  "license": "ISC",
+  "author": "cysteria",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": ""
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.1.5",
+    "nodemon": "^3.1.11"
+  },
+  "devDependencies": {}
+}
